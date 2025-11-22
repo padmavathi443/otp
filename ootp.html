@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>otp generator</h1>
+    <button onclick="getotp()">Generate otp</button>   
+    <h1 id="otpq"></h1>
+
+    <script>
+        function getotp(){
+            let otp=Math.floor(1000+(Math.random()*9000))
+            var text=document.getElementById('otpq')
+            text.innerText="otp:"+otp 
+        }
+    </script>
+</body>
+</html>
